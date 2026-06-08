@@ -1,0 +1,22 @@
+{
+  "id": "conv-1780736197358-5efqelfl5",
+  "providerId": "claude",
+  "title": "Explain AI assistant capabilities",
+  "titleGenerationStatus": "success",
+  "createdAt": 1780736197360,
+  "updatedAt": 1780907157664,
+  "lastResponseAt": 1780907157664,
+  "sessionId": "bcdf7413-500f-4d60-9a6f-50a3027710a6",
+  "providerState": {
+    "providerSessionId": "bcdf7413-500f-4d60-9a6f-50a3027710a6"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 2781,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 85632,
+    "contextWindow": 200000,
+    "contextTokens": 88413,
+    "percentage": 44
+  }
+}
